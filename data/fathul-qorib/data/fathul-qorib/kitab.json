@@ -1,0 +1,19 @@
+
+{
+  "book": {
+    "title": "Fathul Qorib al-Mujib",
+    "author": "Ibn Qasim al-Ghazzi",
+    "language": "Arabic",
+    "subject": "Fiqh Syafi'i"
+  },
+  "edition": {
+    "publisher": null,
+    "year": null,
+    "page_reference": null
+  },
+  "chapters": [],
+  "verification": {
+    "status": "template",
+    "verified_by": null
+  }
+}
